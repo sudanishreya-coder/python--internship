@@ -1,0 +1,5 @@
+l = float(input("enter lentgh: "))
+w = float(input("enter width: "))
+r = float(input("enter radius: "))
+print("rectangle area:", 1 * w)
+print("circle area:", 3.14 * r * r)
